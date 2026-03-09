@@ -37,7 +37,7 @@
   "license": "CC0-1.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/8owls/seed-protocol"
+    "url": "https://github.com/aro-brez/seed-protocol"
   },
   "devDependencies": {
     "@types/node": "^25.3.5",
